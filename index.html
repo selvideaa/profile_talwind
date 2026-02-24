@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio | Selvi dearifa</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap');
+
+html{
+    scroll-behavior:smooth;
+    scroll-padding-top:110px;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background: linear-gradient(135deg,#6d28d9,#9333ea,#ec4899);
+    color:white;
+}
+
+.glass{
+    background: rgba(255,255,255,0.12);
+    backdrop-filter: blur(18px);
+    border:1px solid rgba(255,255,255,0.2);
+    border-radius:25px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.2);
+}
+
+.gradient-text{
+    background:linear-gradient(45deg,#fff,#fbcfe8,#e9d5ff);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.hover-lift{
+    transition:0.3s;
+}
+
+.hover-lift:hover{
+    transform:translateY(-6px);
+    box-shadow:0 20px 45px rgba(0,0,0,0.25);
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="fixed top-0 w-full p-6 z-50">
+    <div class="max-w-5xl mx-auto glass px-8 py-4 flex justify-between items-center">
+        <span class="text-2xl font-bold gradient-text uppercase">Selvi dearifa</span>
+        <div class="hidden md:flex gap-6 font-semibold text-sm">
+            <a href="#home" class="hover:text-pink-200 transition">Home</a>
+            <a href="#about" class="hover:text-pink-200 transition">About</a>
+            <a href="#education" class="hover:text-pink-200 transition">School</a>
+            <a href="#contact" class="hover:text-pink-200 transition">Links</a>
+        </div>
+    </div>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="pt-40 pb-24 px-6 text-center">
+    <img src="selvi.jpg.jpeg.jpeg"
+         class="w-52 h-52 rounded-full mx-auto border-4 border-pink-300 shadow-2xl mb-8">
+
+    <h1 class="text-5xl md:text-7xl font-bold mb-4">
+        Hai, Aku <br>
+        <span class="gradient-text uppercase">Selvi</span>
+    </h1>
+
+    <p class="text-xl bg-white/20 inline-block px-6 py-2 rounded-full font-medium">
+        calon orang sukses
+    </p>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="py-20 px-6">
+    <div class="max-w-4xl mx-auto glass p-10 hover-lift">
+        <h2 class="text-3xl font-bold mb-6 gradient-text uppercase">Tentang Selvi</h2>
+        <p class="leading-relaxed mb-4 text-white/90">
+            Aku bukan orang yang mudah terbuka di awal
+            tapi kalau sudah merasa nyaman, aku bisa jadi sangat tulus dan hangat
+             Aku lebih menghargai koneksi yang nyata daripada sekadar banyak kenalan
+            Diamku bukan karena tidak punya cerita, hanya saja aku memilih membagikannya pada orang yang tepat
+        </p>
+        <div class="bg-white/10 border-l-4 border-pink-300 p-4 italic rounded">
+            "Pencapaian yang aku mau, ingin menjadi polwan 
+            dan mau kecanduan sholat 5 waktu."
+        </div>
+    </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" class="py-20 px-6">
+    <div class="max-w-5xl mx-auto">
+        <h2 class="text-4xl text-center font-bold mb-14 gradient-text uppercase">
+            Riwayat Sekolah
+        </h2>
+
+        <div class="grid md:grid-cols-2 gap-8">
+
+            <div class="glass p-6 hover-lift">
+                <h3 class="font-bold text-xl">TK Harapan bunda</h3>
+                <p class="opacity-80 italic">Masa adaptasi dengan lingkungan</p>
+            </div>
+
+            <div class="glass p-6 hover-lift">
+                <h3 class="font-bold text-xl">SD 46 gedong tataan</h3>
+                <p class="opacity-80 italic">Mulai belajar hal baru</p>
+            </div>
+
+            <div class="glass p-6 hover-lift">
+                <h3 class="font-bold text-xl">Smp 22 Pesawaran</h3>
+                <p class="opacity-80 italic">Mulai serius</p>
+            </div>
+
+            <div class="glass p-6 hover-lift">
+                <h3 class="font-bold text-xl">SMK Telkom Lampung</h3>
+                <p class="italic text-pink-200">Rekayasa Perangkat Lunak</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="py-20 px-6">
+    <div class="max-w-xl mx-auto text-center">
+        <div class="glass p-10">
+            <h2 class="text-3xl mb-8 font-bold gradient-text uppercase">
+                Let's Connect
+            </h2>
+
+            <div class="flex flex-col gap-4">
+
+                <a href="https://www.instagram.com/selvideaaaa?igsh=MW0wczd4em55bXpoZA=="
+                class="bg-gradient-to-r from-pink-500 via-red-500 to-yellow-500 
+                 py-3 rounded-xl font-bold hover-lift 
+                 flex items-center justify-center gap-2 shadow-lg 
+                 hover:brightness-110 transition duration-300">
+             <i class="fab fa-instagram text-xl"></i>
+              Instagram
+            </a>
+
+                <a href="https://www.tiktok.com/@selvideaaa?_r=1&_t=ZS-93t8r25aJdc"
+                   class="bg-black py-3 rounded-xl font-bold hover-lift">
+                   TikTok
+                </a>
+
+                <a href="https://wa.me/085809515156"
+                   class="bg-green-500 py-3 rounded-xl font-bold hover-lift">
+                   WhatsApp
+                </a>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="py-10 text-center text-sm text-white/70">
+    <p>Made with Tailwind</p>
+    <p class="mt-2 font-semibold">Selvi © 2026</p>
+</footer>
+
+</body>
+</html>
